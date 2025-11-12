@@ -48,43 +48,42 @@ It is designed to help healthcare administrators and analysts make data-driven d
 
 
 
-**File**: `healthcare\\\\\\\_dataset.csv`
 
 
 
-|  **Column Name**            |            **Description**                                                                         |
+|  **Column Name**            |            **Description**                                                   |
 
 |-----------------------------|------------------------------------------------------------------------------|
 
-|    **Name**                        |    Name of the patient                                                                    |
+|    **Name**                 |    Name of the patient                                                       |
 
-|    **Age**                            |    Age of the patient                                                                       |
+|    **Age**                  |    Age of the patient                                                        |
 
-|    **Gender**                      |   Gender of the patient (Male/Female/Other)                               |
+|    **Gender**               |   Gender of the patient (Male/Female/Other)                                  |
 
-|    **Blood Type**                |   Blood group of the patient (A+, O-, B+, etc.)                            |
+|    **Blood Type**           |   Blood group of the patient (A+, O-, B+, etc.)                              |
 
-|    **Medical Condition**   |   Primary illness or diagnosis for admission                                 |
+|    **Medical Condition**    |   Primary illness or diagnosis for admission                                 |
 
-|    **Date of Admission**   |   Date when the patient was admitted                                           |
+|    **Date of Admission**    |   Date when the patient was admitted                                         |
 
-|    **Doctor**                        |   Name of the attending or consulting doctor                               |
+|    **Doctor**               |   Name of the attending or consulting doctor                                 |
 
-|    **Hospital**                     |   Hospital or healthcare facility name                                            |
+|    **Hospital**             |   Hospital or healthcare facility name                                       |
 
-|    **Insurance**                  |   Type or provider of patient’s health insurance                            |
+|    **Insurance**            |   Type or provider of patient’s health insurance                             |
 
-|    **Billing Amount**         |   Total cost incurred during treatment or stay                                |
+|    **Billing Amount**       |   Total cost incurred during treatment or stay                               |
 
-|    **Room Number**          |   Room or ward assigned to the patient                                         |
+|    **Room Number**          |   Room or ward assigned to the patient                                       |
 
-|    **Admission Type**        |   Category of admission (Emergency, Routine, Urgent, etc.)       |
+|    **Admission Type**       |   Category of admission (Emergency, Routine, Urgent, etc.)                   |
 
-|    **Discharge Date**         |    Date when the patient was discharged                                        |
+|    **Discharge Date**       |    Date when the patient was discharged                                      |
 
-|    **Medication**                |    List or name of medication(s) prescribed                                    |
+|    **Medication**           |    List or name of medication(s) prescribed                                  |
 
-|    **Test Results**              |    Summary or result of key medical tests
+|    **Test Results**         |    Summary or result of key medical tests                                    |
 
 
 
@@ -150,7 +149,7 @@ It is designed to help healthcare administrators and analysts make data-driven d
 
 
 
-![Dashboard Preview](dashboard_image.png)
+![Dashboard Preview](dasboard_image.png)
 
 
 
@@ -202,6 +201,7 @@ Future enhancements such as predictive analytics and real-time integration will 
 
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 
 
 
